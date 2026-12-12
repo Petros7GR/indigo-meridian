@@ -7,21 +7,31 @@
 <style>
   :root { --night:#100a2a; --indigo:#2e1a6e; --lavender:#b9aee8; --ivory:#f4efe6; --gold:#c9a45c; }
   body { margin:0; background:var(--night); color:var(--ivory); font:17px/1.65 Georgia, "Times New Roman", serif; }
-  main { max-width:720px; margin:0 auto; padding:72px 24px; }
+  nav { max-width:720px; margin:0 auto; padding:20px 24px 0; text-align:right; font-size:14px; }
+  nav a { margin-left:18px; }
+  main { max-width:720px; margin:0 auto; padding:48px 24px 72px; }
   h1 { font-weight:normal; font-size:40px; letter-spacing:.14em; margin:0; }
   p.tag { color:var(--lavender); letter-spacing:.18em; font-size:13px; text-transform:uppercase; margin:8px 0 40px; }
   a { color:var(--gold); }
+  .yt { display:inline-flex; align-items:center; gap:10px; margin:8px 0 28px; padding:10px 16px; border:1px solid var(--indigo); border-radius:8px; text-decoration:none; color:var(--ivory); }
+  .yt svg { flex:none; }
   footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--indigo); font-size:14px; color:var(--lavender); }
 </style>
 </head>
 <body>
+<nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 <main>
 <h1>INDIGO MERIDIAN</h1>
 <p class="tag">History, told through the original record</p>
 
-<p>Indigo Meridian is an English-language YouTube channel of short history documentaries built on primary sources: archive photographs, letters, diaries and contemporary reports. Watch it at <a href="https://www.youtube.com/@IndigoMeridian">youtube.com/@IndigoMeridian</a>.</p>
+<p>Indigo Meridian is an English-language YouTube channel of short history documentaries built on primary sources: archive photographs, letters, diaries and contemporary reports.</p>
 
-<p><strong>Indigo Meridian Pipeline</strong> is the channel's private production tool. It is used only by the channel owner to upload and manage the channel's own videos through the YouTube Data API.</p>
+<a class="yt" href="https://www.youtube.com/@IndigoMeridian">
+  <svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><rect width="34" height="24" rx="6" fill="#ff0000"/><path d="M13.5 6.5v11l9.5-5.5z" fill="#fff"/></svg>
+  <span>Watch Indigo Meridian on YouTube</span>
+</a>
+
+<p><strong>Indigo Meridian Pipeline</strong> is the channel's private production tool. It is used only by the channel owner to upload and manage the channel's own videos through YouTube API Services (YouTube Data API v3). By using it, the owner agrees to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see our <a href="privacy.html">Privacy Policy</a>, which also refers to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <footer><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="mailto:indigostudios83@gmail.com">Contact</a></footer>
 </main>
